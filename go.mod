@@ -3,7 +3,7 @@ module go.unistack.org/micro-codec-toml/v5
 go 1.26
 
 require (
-	github.com/BurntSushi/toml v1.4.0
+	github.com/BurntSushi/toml v1.6.0
 	go.unistack.org/micro-proto/v5 v5.0.0
 	go.unistack.org/micro/v5 v5.0.4
 )
